@@ -1,6 +1,6 @@
 <!-- Top banner -->
 <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=703ee5&text=Welcome+to+my+profile&height=150&fontSize=60&desc=feel%20free%20to+roam&descAlignY=75&descAlign=60" />
-<h3 align="center">Senior 'Vibe' Engineer from Penang</h3>
+<h3 align="center">Normal 'Vibe' Engineer from Penang</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?lines=Upcoming+Stack+Developer;Open+Source+Enthusiast;Always+learning+new+things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" />
